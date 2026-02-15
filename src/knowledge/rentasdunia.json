@@ -1,0 +1,98 @@
+{
+  "company_profile": {
+    "name": "RentasDunia",
+    "tagline": "Pengalaman travel + edutourism berjiwa Islam",
+    "founded": "TBD",
+    "mission": "(Bos akan isi) Fokus bina pengalaman bermakna di Maghribi & Jordan",
+    "certifications": [],
+    "team_highlights": []
+  },
+  "focus_niche": {
+    "travel": "(Isi kemudian) Pakej experiential Maghribi/Jordan untuk keluarga, korporat, ziarah",
+    "edutourism": "(Isi kemudian) Program pelajar fokus budaya, bahasa Arab, dan mentoring",
+    "core_values": ["Keselamatan", "Pengalaman bermakna", "Mutawif & pengiring terlatih"]
+  },
+  "safety_info": {
+    "general": "(Isi kemudian) SOP keselamatan, briefing pre-trip, insurance",
+    "maghribi": "(Isi kemudian) Kawasan fokus, network ground handler",
+    "jordan": "(Isi kemudian) Protokol keselamatan",
+    "contingency_plan": "(Isi kemudian) Prosedur jika itinerary berubah",
+    "mutawif_support": "(Isi kemudian) Bilangan mutawif/guide per kumpulan"
+  },
+  "itinerary_sample": [
+    {
+      "type": "travel",
+      "duration_days": 8,
+      "highlights": ["Casablanca", "Chefchaouen", "Fez", "Sahara sunset"],
+      "accommodation": "(Isi kemudian)",
+      "activities": [
+        "(Isi) Lawatan sejarah",
+        "(Isi) Pengalaman culinary",
+        "(Isi) Sesi refleksi"
+      ]
+    },
+    {
+      "type": "edutourism",
+      "duration_days": 10,
+      "highlights": ["Madrasah partners", "Language workshop", "Community service"],
+      "accommodation": "(Isi)",
+      "activities": [
+        "(Isi) Modul akademik",
+        "(Isi) Sesi bersama alumni"
+      ]
+    }
+  ],
+  "costing": {
+    "travel": {
+      "range_per_person": "RMXXXX–RMYYYY",
+      "includes": ["Flight?", "Hotel?", "Meals?"],
+      "excludes": ["Perbelanjaan peribadi", "Visa fee"]
+    },
+    "edutourism": {
+      "range_per_student": "RMXXXX–RMYYYY",
+      "includes": ["Program fee", "Penginapan"],
+      "excludes": ["Pocket money"]
+    }
+  },
+  "visa_process": {
+    "maghribi": "(Isi) Steps, docs, lead time",
+    "jordan": "(Isi)",
+    "support": "(Isi) Bantuan pihak RentasDunia"
+  },
+  "faq_list": [
+    {
+      "question": "Syarikat ni baru ke?",
+      "answer": "(Isi jawapan rasmi)",
+      "tags": ["company_profile"]
+    },
+    {
+      "question": "Macam mana keselamatan di Maghribi?",
+      "answer": "(Isi jawapan rasmi)",
+      "tags": ["safety_info", "maghribi"]
+    },
+    {
+      "question": "Ada mutawif ke?",
+      "answer": "(Isi jawapan)",
+      "tags": ["mutawif_support"]
+    },
+    {
+      "question": "Visa susah tak?",
+      "answer": "(Isi jawapan)",
+      "tags": ["visa_process"]
+    },
+    {
+      "question": "Kalau tak cukup peserta macam mana?",
+      "answer": "(Isi jawapan)",
+      "tags": ["contingency_plan"]
+    }
+  ],
+  "comparative_advantages": [
+    "(Isi) Team berpengalaman",
+    "(Isi) Kelas pre/post trip",
+    "(Isi) Sokongan WhatsApp 24/7"
+  ],
+  "whatsapp_redirect": {
+    "primary_number": "+60XXXXXXXXXX",
+    "cta_text": "Klik untuk WhatsApp konsultan RentasDunia"
+  }
+}
